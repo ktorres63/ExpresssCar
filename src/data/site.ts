@@ -22,7 +22,7 @@ export const contactDetails: ContactDetails = {
 // Imágenes de secciones dentro de public/.
 export const siteImages: { arequipa: string | null; services: string; fleet: string } = {
   arequipa: '/images/mapaArequipa.webp',
-  services: '/images/imgBusiness.webp',
+  services: '/images/imgBusiness.jpeg',
   fleet: '/images/FlotaIA.webp',
 };
 

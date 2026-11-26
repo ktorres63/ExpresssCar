@@ -34,6 +34,8 @@ const es = {
     description:
       'Viaja cómodo y seguro con nuestros choferes calificados, incluidos en todos los servicios. Alquiler de vehículos y transporte privado para viajes locales e interprovinciales, servicios para empresas, grupos y particulares. Traslados al aeropuerto y otros destinos. ¡Reserva tu servicio hoy mismo!',
     cta: 'Solicitar cotización',
+    promo:
+      '¡Muévete sin preocupaciones! Todos nuestros servicios de alquiler de auto con chofer incluyen 300 km de combustible gratis.',
     note: 'Cuéntanos qué necesitas. Nuestro equipo revisará tu pedido y te contactará para dejar tu servicio listo.',
   },
   fleet: {
@@ -204,6 +206,8 @@ const en = {
     description:
       'Travel comfortably and safely with our qualified drivers, included in all our services. We offer vehicle rentals and private transportation for local and interprovincial trips, corporate services, and transportation for groups and individuals. Airport transfers and transportation to other destinations. Book your service today!',
     cta: 'Request a quote',
+    promo:
+      'Move without worries! All our chauffeured car rental services include 300 km of free fuel.',
     note: 'Tell us what you need. Our team will review your request and contact you to get your service ready.',
   },
   fleet: {

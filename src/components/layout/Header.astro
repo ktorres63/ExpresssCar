@@ -1,7 +1,7 @@
 ---
 import { Menu, X } from '@lucide/astro';
-import { getAlternateLang, getLangHref, useTranslations } from '../../i18n/utils';
-import type { Lang } from '../../i18n/ui';
+import { getLangHref, useTranslations } from '../../i18n/utils';
+import { locales, type Lang } from '../../i18n/ui';
 
 interface Props {
 	lang: Lang;
@@ -9,7 +9,6 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-const alternateLang = getAlternateLang(lang);
 ---
 
 <header class="sticky top-0 z-50 bg-charcoal text-white">
@@ -50,17 +49,36 @@ const alternateLang = getAlternateLang(lang);
 					}
 				</ul>
 			</nav>
-			<a
-				href={getLangHref(alternateLang)}
-				hreflang={alternateLang}
-				lang={alternateLang}
-				aria-label={t.header.switchLabel}
-				data-lang-switch
-				data-href={getLangHref(alternateLang)}
-				class="inline-flex min-h-11 min-w-11 items-center justify-center border border-white/30 px-2.5 text-xs font-bold uppercase tracking-[0.18em] text-white transition-colors duration-200 hover:border-white hover:bg-white hover:text-charcoal"
+			<div
+				class="inline-flex items-center gap-0.5 rounded-full bg-white/10 p-0.5 text-[11px] font-semibold uppercase tracking-[0.14em]"
+				role="group"
+				aria-label={t.header.languageLabel}
 			>
-				{t.header.switchShort}
-			</a>
+				{
+					locales.map((locale) => {
+						const isCurrent = locale === lang;
+						return (
+							<a
+								href={getLangHref(locale)}
+								hreflang={locale}
+								lang={locale}
+								aria-label={locale === 'es' ? 'Español' : 'English'}
+								aria-current={isCurrent ? 'true' : undefined}
+								data-lang-switch={isCurrent ? undefined : ''}
+								data-href={isCurrent ? undefined : getLangHref(locale)}
+								class:list={[
+									'relative inline-flex h-8 min-w-9 items-center justify-center rounded-full px-2.5 transition-colors duration-200 after:absolute after:-inset-y-1.5 after:inset-x-0 after:content-[\'\']',
+									isCurrent
+										? 'bg-white/85 text-charcoal shadow-sm'
+										: 'text-white/65 hover:bg-white/10 hover:text-white',
+								]}
+							>
+								{locale.toUpperCase()}
+							</a>
+						);
+					})
+				}
+			</div>
 			<button
 				type="button"
 				class="inline-flex size-12 items-center justify-center lg:hidden"

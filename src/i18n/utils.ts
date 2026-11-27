@@ -8,7 +8,3 @@ export function useTranslations(lang: Lang) {
 export function getLangHref(lang: Lang): string {
   return lang === defaultLang ? '/' : `/${lang}/`;
 }
-
-export function getAlternateLang(lang: Lang): Lang {
-  return lang === 'es' ? 'en' : 'es';
-}

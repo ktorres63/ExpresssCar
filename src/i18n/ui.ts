@@ -20,14 +20,13 @@ const es = {
     { label: 'Nosotros', href: '#nosotros' },
     { label: 'Contacto', href: '#contacto' },
   ],
-  enterprice: 'Grupo MACSE E.I.R.L',
+  enterprice: 'Grupo MACSE',
   header: {
     skip: 'Saltar al contenido',
     navLabel: 'Principal',
     menuOpen: 'Abrir menú',
     menuClose: 'Cerrar menú',
-    switchLabel: 'Ver sitio en inglés',
-    switchShort: 'EN',
+    languageLabel: 'Idioma',
   },
   hero: {
     title: 'Que tu tiempo no se detenga.',
@@ -35,7 +34,7 @@ const es = {
       'Viaja cómodo y seguro con nuestros choferes calificados, incluidos en todos los servicios. Alquiler de vehículos y transporte privado para viajes locales e interprovinciales, servicios para empresas, grupos y particulares. Traslados al aeropuerto y otros destinos. ¡Reserva tu servicio hoy mismo!',
     cta: 'Solicitar cotización',
     promo:
-      '¡Muévete sin preocupaciones! Todos nuestros servicios de alquiler de auto con chofer incluyen 300 km de combustible gratis.',
+      '¡Muévete sin preocupaciones! Todos nuestros servicios de Alquiler y Remisse incluyen Conductor y 300 Km de combustible.',
     note: 'Cuéntanos qué necesitas. Nuestro equipo revisará tu pedido y te contactará para dejar tu servicio listo.',
   },
   fleet: {
@@ -198,8 +197,7 @@ const en = {
     navLabel: 'Main',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
-    switchLabel: 'View site in Spanish',
-    switchShort: 'ES',
+    languageLabel: 'Language',
   },
   hero: {
     title: 'So your time doesn\'t stop.',

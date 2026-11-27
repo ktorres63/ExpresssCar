@@ -191,7 +191,7 @@ const en = {
     { label: 'About', href: '#nosotros' },
     { label: 'Contact', href: '#contacto' },
   ],
-  enterprice: 'Grupo MACSE E.I.R.L',
+  enterprice: 'Grupo MACSE',
   header: {
     skip: 'Skip to content',
     navLabel: 'Main',
@@ -205,7 +205,7 @@ const en = {
       'Travel comfortably and safely with our qualified drivers, included in all our services. We offer vehicle rentals and private transportation for local and interprovincial trips, corporate services, and transportation for groups and individuals. Airport transfers and transportation to other destinations. Book your service today!',
     cta: 'Request a quote',
     promo:
-      'Move without worries! All our chauffeured car rental services include 300 km of free fuel.',
+      'Move without worries! All our Rental and Remisse services include a driver and 300 km of fuel.',
     note: 'Tell us what you need. Our team will review your request and contact you to get your service ready.',
   },
   fleet: {
@@ -278,7 +278,7 @@ const en = {
     ],
   },
   arequipa: {
-    title: 'Choose how you want to travel.',
+    title: 'Choose how you want to travel',
     description:
       'If you are visiting Arequipa for tourism, business or an event, we can arrange your private transport. We coordinate the service according to the dates and itinerary you agree with us.',
     cta: 'Request a quote',

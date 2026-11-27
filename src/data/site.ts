@@ -3,8 +3,8 @@ export interface ContactDetails {
   whatsapp: string | null;
   // Teléfono para mostrar; el enlace tel: se genera limpiando espacios y símbolos.
   phone: string | null;
-  // Correo de contacto.
-  email: string | null;
+  // Correos de contacto, en el orden en que se muestran.
+  emails: string[];
 }
 
 // Datos que no se traducen: marca, contacto e imágenes.
@@ -15,8 +15,8 @@ export const site = {
 
 export const contactDetails: ContactDetails = {
   whatsapp: '51922868685',
-  phone: "+51 922868685",
-  email: "reservas@gl-exprescar.com",
+  phone: '+51 922868685',
+  emails: ['reservas@gl-exprescar.com', 'contacto@gl-exprescar.com'],
 };
 
 // Imágenes de secciones dentro de public/.

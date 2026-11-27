@@ -18,10 +18,15 @@ const whatsappHref = contactDetails.whatsapp
 	? `https://wa.me/${contactDetails.whatsapp}?text=${quoteMessage}`
 	: null;
 
+// El teléfono se muestra formateado, pero el enlace tel: necesita solo dígitos y "+".
+const phoneHref = contactDetails.phone
+	? `tel:${contactDetails.phone.replace(/[^\d+]/g, '')}`
+	: null;
+
 const channels = [
 	{
 		label: t.contact.channels.whatsapp.label,
-		value: contactDetails.whatsapp,
+		value: "+51 922868685",
 		href: whatsappHref,
 		icon: MessageCircle,
 		pending: t.contact.channels.whatsapp.pending,
@@ -29,7 +34,7 @@ const channels = [
 	{
 		label: t.contact.channels.phone.label,
 		value: contactDetails.phone,
-		href: contactDetails.phone ? `tel:+${contactDetails.phone}` : null,
+		href: phoneHref,
 		icon: Phone,
 		pending: t.contact.channels.phone.pending,
 	},

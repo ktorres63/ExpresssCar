@@ -1,9 +1,9 @@
 export interface ContactDetails {
-  // WhatsApp en formato internacional sin "+", por ejemplo 51XXXXXXXXX. Pendiente de confirmar por el cliente.
+  // WhatsApp en formato internacional sin "+", por ejemplo 51XXXXXXXXX.
   whatsapp: string | null;
-  // Pendiente de confirmar por el cliente.
+  // Teléfono para mostrar; el enlace tel: se genera limpiando espacios y símbolos.
   phone: string | null;
-  // Pendiente de confirmar por el cliente.
+  // Correo de contacto.
   email: string | null;
 }
 
@@ -15,8 +15,8 @@ export const site = {
 
 export const contactDetails: ContactDetails = {
   whatsapp: '51922868685',
-  phone: null,
-  email: null,
+  phone: "+51 922868685",
+  email: "reservas@gl-exprescar.com",
 };
 
 // Imágenes de secciones dentro de public/.
